@@ -1,0 +1,15 @@
+Lib/
+Include/
+pyvenv.cfg
+
+**/.ipynb_checkpoints/
+
+data/
+
+*.pyc
+__pycache__/
+
+*.log
+
+.DS_Store
+Thumbs.db
