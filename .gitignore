@@ -1,5 +1,9 @@
 Lib/
 Include/
+include/
+lib/
+lib64/
+bin/
 pyvenv.cfg
 
 **/.ipynb_checkpoints/
